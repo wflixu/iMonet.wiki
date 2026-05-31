@@ -1,78 +1,81 @@
-iMonet 是一款优雅的 macOS 本地图片浏览器，用 SwiftUI 构建。
+<h1 data-heading="iMonet">iMonet</h1>
+<p><strong>iMonet</strong> 是一款优雅的 macOS 本地图片浏览器，用 SwiftUI 构建。</p>
+<p>轻量、快速、无干扰 — 专注于纯粹地看图体验。</p>
 
 https://github.com/user-attachments/assets/f9faccb3-531e-4000-bc7f-e58fb922e6da
 
+<h2 data-heading="功能">功能</h2>
+<ul>
+<li><strong>文件夹浏览</strong> — 打开文件夹自动加载所有图片，←/→ 切换</li>
+<li><strong>智能缩放</strong> — Cmd + 滚轮以鼠标位置为中心缩放，拖拽平移</li>
+<li><strong>浮动工具栏</strong> — 底层工具条，自动隐藏，不挡画面</li>
+<li><strong>缩略图侧栏</strong> — 左侧缩略图列表，快速定位</li>
+<li><strong>信息面板</strong> — 右侧显示图片尺寸、文件大小、格式等元数据</li>
+<li><strong>键盘全操作</strong> — 几乎不需要鼠标</li>
+</ul>
+<h2 data-heading="安装">安装</h2>
+<p>[从 App Store 下载 iMonet]（待补充 App Store 链接）（¥15 买断，7 天免费试用）</p>
+<p>或从 <a href="https://github.com/wflixu/Monet/releases" class="external-link" target="_blank" rel="noopener nofollow" aria-label="https://github.com/wflixu/Monet/releases" data-tooltip-position="top">GitHub Releases</a> 下载最新版本。</p>
+<blockquote>
+<p>macOS 15+ | Apple Silicon &#x26; Intel</p>
+</blockquote>
+<h2 data-heading="快捷键">快捷键</h2>
+
+快捷键 | 操作
+-- | --
+← / → | 上一张 / 下一张
+↑ / ↓ | 上一张 / 下一张
+Cmd + 滚轮 | 以鼠标位置缩放
+拖拽 | 平移已缩放的图片
 
 
+<h2 data-heading="隐私">隐私</h2>
+<p>iMonet 完全离线运行，<strong>不收集任何数据</strong>，不上传，无追踪。
+→ <a href="隐私政策" data-href="隐私政策" class="internal-link">隐私政策</a></p>
+<h2 data-heading="反馈">反馈</h2>
+<ul>
+<li><a href="https://github.com/wflixu/Monet/issues" class="external-link" target="_blank" rel="noopener nofollow" aria-label="https://github.com/wflixu/Monet/issues" data-tooltip-position="top">报告 Bug / 提建议</a></li>
+<li>开源协议：GPL v3</li>
+</ul># iMonet
 
-     轻量、快速、无干扰 — 专注于纯粹地看图体验。
-     功能
+**iMonet** 是一款优雅的 macOS 本地图片浏览器，用 SwiftUI 构建。
 
-     - 文件夹浏览 — 打开文件夹自动加载所有图片，←/→ 切换
-     - 智能缩放 — Cmd + 滚轮以鼠标位置为中心缩放，拖拽平移
-     - 浮动工具栏 — 底层工具条，自动隐藏，不挡画面
-     - 缩略图侧栏 — 左侧缩略图列表，快速定位
-     - 信息面板 — 右侧显示图片尺寸、文件大小、格式等元数据
-     - 键盘全操作 — 几乎不需要鼠标
-     安装
+轻量、快速、无干扰 — 专注于纯粹地看图体验。
 
-     从 App Store 下载 iMonet（¥15 买断，7 天免费试用）
+## 功能
 
-     或从 GitHub Releases 下载最新版本。
+- **文件夹浏览** — 打开文件夹自动加载所有图片，←/→ 切换
+- **智能缩放** — Cmd + 滚轮以鼠标位置为中心缩放，拖拽平移
+- **浮动工具栏** — 底层工具条，自动隐藏，不挡画面
+- **缩略图侧栏** — 左侧缩略图列表，快速定位
+- **信息面板** — 右侧显示图片尺寸、文件大小、格式等元数据
+- **键盘全操作** — 几乎不需要鼠标
 
-     > macOS 15+ ｜ Apple Silicon & Intel
-     快捷键
+## 安装
 
-     | 快捷键     | 操作             |
-     |------------|------------------|
-     | ← / →      | 上一张 / 下一张  |
-     | ↑ / ↓      | 上一张 / 下一张  |
-     | Cmd + 滚轮 | 以鼠标位置缩放   |
-     | 拖拽       | 平移已缩放的图片 |
-     隐私
+[从 App Store 下载 iMonet]（待补充 App Store 链接）（¥15 买断，7 天免费试用）
 
-     iMonet 完全离线运行，不收集任何数据，不上传，无追踪。
-     → 隐私政策
-     反馈
+或从 [[GitHub Releases](https://github.com/wflixu/Monet/releases)](https://github.com/wflixu/Monet/releases) 下载最新版本。
 
-     - 报告 Bug / 提建议
-     - 开源协议：GPL v3
+> macOS 15+ | Apple Silicon & Intel
 
-     方案 B — 更偏产品风格（如果想让 wiki 像产品官网）：
+## 快捷键
 
-     markdown
-     iMonet
+| 快捷键 | 操作 |
+|--------|------|
+| ← / → | 上一张 / 下一张 |
+| ↑ / ↓ | 上一张 / 下一张 |
+| Cmd + 滚轮 | 以鼠标位置缩放 |
+| 拖拽 | 平移已缩放的图片 |
 
-     > 纯粹看图，仅此而已。
+## 隐私
 
-     一个 macOS 上的本地图片浏览器 —— 不修图、不管理、不云同步。就是快、干净、看得舒服。
-     为什么用 iMonet？
+iMonet 完全离线运行，**不收集任何数据**，不上传，无追踪。
+→ [[隐私政策](https://github.com/wflixu/Monet/wiki/Home--%E2%80%90%E2%80%90-iMonet/%E9%9A%90%E7%A7%81%E6%94%BF%E7%AD%96)](隐私政策)
 
-     系统预览.app 不够用？ 它总是打开新窗口，没有文件夹轮流浏览。
+## 反馈
 
-     专业看图软件太重？ 动辄几百 MB，启动慢。
-
-     iMonet 就是那个恰到好处的选择：启动即看，键盘操作，全屏沉浸。
-     它能做什么
-
-     - 打开一个文件夹 → 自动加载所有图片
-     - ←/→ 翻页 / Cmd+滚轮缩放 / 拖拽平移
-     - 左侧缩略图预览 + 右侧图片信息（尺寸、格式、文件大小）
-     - 浮动工具栏，看图时自动隐藏
-     - 支持常见格式：JPEG、PNG、HEIC、GIF、WebP
-     定价
-
-     免费下载 + ¥15 买断（7 天免费试用，到期自动降级，不自动扣费）
-     系统要求
-
-     macOS 15 Sequoia+ ｜ 仅 4.2 MB
-     技术栈
-
-     Swift 6.0 + SwiftUI + AppKit 混编，纯原生。
-
-     隐私政策 ｜ GitHub
-
-     我的建议：用方案 A，wiki 更适合当"用户手册"而不是产品 landing page。可以再在下面加一屏放详细的 feature
-     说明和截图占位。如果你偏好哪个方向，我直接写到 wiki 仓库里。
+- [[报告 Bug / 提建议](https://github.com/wflixu/Monet/issues)](https://github.com/wflixu/Monet/issues)
+- 开源协议：GPL v3
 
 
